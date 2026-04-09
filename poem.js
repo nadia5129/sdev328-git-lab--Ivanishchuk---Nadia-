@@ -43,6 +43,11 @@ const poem = `
     Who brave the night and make it work.
     We'll meet again at dawn's first ray,
     With coffee brewed and bugs to slay.
+
+    No plan, just vibes, I type away,
+    It somehow works—I call it a day.
+    Ask me to fix it? I’ll politely decline,
+    Because I have no clue why it’s fine.
 `;
 
 console.log(poem);
